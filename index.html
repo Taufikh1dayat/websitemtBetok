@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desa Montong Betok - A Slice of Paradise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+
+            <!-- Kolom Kiri untuk Logo -->
+            <div class="flex-1">
+                <h1 class="text-2xl font-bold text-gray-900">Desa Montong Betok</h1>
+            </div>
+
+            <!-- Kolom Tengah untuk Navigasi -->
+            <nav class="hidden md:flex space-x-8 flex-none">
+                <a href="#about" class="text-gray-600 hover:text-lime-600 transition duration-300">About</a>
+                <a href="#gallery" class="text-gray-600 hover:text-lime-600 transition duration-300">Gallery</a>
+                <a href="#attractions" class="text-gray-600 hover:text-lime-600 transition duration-300">Attractions</a>
+                <a href="#location" class="text-gray-600 hover:text-lime-600 transition duration-300">Location</a>
+                <a href="#penyuratan" class="text-gray-600 hover:text-lime-600 transition duration-300">Persuratan</a>
+            </nav>
+
+            <!-- Kolom Kanan untuk Tombol Menu Mobile & Penyeimbang -->
+            <div class="flex-1 text-right">
+                <button id="mobile-menu-button" class="md:hidden text-gray-800 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4">
+            <a href="#about" class="block py-2 text-gray-600 hover:text-lime-600">About</a>
+            <a href="#gallery" class="block py-2 text-gray-600 hover:text-lime-600">Gallery</a>
+            <a href="#attractions" class="block py-2 text-gray-600 hover:text-lime-600">Attractions</a>
+            <a href="#location" class="block py-2 text-gray-600 hover:text-lime-600">Location</a>
+            <a href="#cetakpdf" class="block py-2 text-gray-600 hover:text-lime-600">Persuratan </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-screen flex items-center justify-center text-white text-center">
+        <div class="max-w-3xl px-4">
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4" style="animation: fadeIn 1s ease-out;">
+                Welcome to Desa Montong Betok</h2>
+            <p class="text-lg md:text-xl mb-8 text-slate-200" style="animation: fadeIn 1.5s ease-out;">Experience the
+                untouched beauty and tranquility of authentic village life.</p>
+            <a href="#about"
+                class="bg-lime-500 hover:bg-lime-600 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105"
+                style="animation: fadeIn 2s ease-out;">Explore More</a>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-6 py-16 md:py-24">
+
+        <!-- About Section -->
+        <section id="about" class="mb-16 md:mb-24 fade-in-section">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="rounded-lg overflow-hidden shadow-2xl">
+                    <img src="https://placehold.co/600x400/84cc16/ffffff?text=Village+Life" alt="A smiling villager"
+                        class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">A Story of Harmony</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Nestled among lush green rice paddies and whispering bamboo forests, Desa Lestari is a testament
+                        to the timeless harmony between nature and humanity. Our community thrives on age-old
+                        traditions, warm hospitality, and a deep respect for the land that sustains us.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Discover the gentle rhythm of life here, from the morning mist over the fields to the vibrant
+                        evening markets. Every corner of Desa Lestari has a story to tell, and we invite you to become a
+                        part of it.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="text-center mb-16 md:mb-24 fade-in-section">
+            <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Glimpses of Our Home</h3>
+            <p class="max-w-2xl mx-auto text-gray-600 mb-12">A collection of moments that capture the spirit and beauty
+                of Desa Lestari.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="grid gap-4">
+                    <div><img
+                            class="h-auto max-w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300"
+                            src="https://placehold.co/500x300/bef264/1e293b?text=Rice+Paddies" alt=""></div>
+                    <div><img
+                            class="h-auto max-w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300"
+                            src="https://placehold.co/500x800/4d7c0f/ffffff?text=Local+Market" alt=""></div>
+                </div>
+                <div class="grid gap-4">
+                    <div><img
+                            class="h-auto max-w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300"
+                            src="https://placehold.co/500x700/a3e635/1e293b?text=Waterfall" alt=""></div>
+                    <div><img
+                            class="h-auto max-w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300"
+                            src="https://placehold.co/500x400/166534/ffffff?text=Children+Playing" alt=""></div>
+                </div>
+                <div class="grid gap-4">
+                    <div><img
+                            class="h-auto max-w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300"
+                            src="https://placehold.co/500x300/d9f99d/1e293b?text=Traditional+House" alt=""></div>
+                    <div><img
+                            class="h-auto max-w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300"
+                            src="https://placehold.co/500x800/65a30d/ffffff?text=Ceremony" alt=""></div>
+                </div>
+                <div class="grid gap-4">
+                    <div><img
+                            class="h-auto max-w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300"
+                            src="https://placehold.co/500x700/84cc16/ffffff?text=Sunset+View" alt=""></div>
+                    <div><img
+                            class="h-auto max-w-full rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300"
+                            src="https://placehold.co/500x400/22c55e/1e293b?text=River" alt=""></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Attractions Section -->
+        <section id="attractions" class="text-center mb-16 md:mb-24 fade-in-section">
+            <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What to See & Do</h3>
+            <p class="max-w-2xl mx-auto text-gray-600 mb-12">Explore the natural wonders and cultural landmarks that
+                make our village unique.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/22c55e/ffffff?text=Emerald+Waterfall"
+                        class="w-full h-48 object-cover" alt="Emerald Waterfall">
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Emerald Waterfall</h4>
+                        <p class="text-gray-600">A hidden gem where you can enjoy the cool, refreshing water surrounded
+                            by lush greenery. A perfect spot for relaxation.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/f59e0b/ffffff?text=Sunrise+Hill"
+                        class="w-full h-48 object-cover" alt="Sunrise Hill">
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Sunrise Hill</h4>
+                        <p class="text-gray-600">Take an early morning trek to witness a breathtaking sunrise over the
+                            entire valley. The view is truly unforgettable.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/8b5cf6/ffffff?text=Artisan+Market"
+                        class="w-full h-48 object-cover" alt="Artisan Market">
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2">Artisan Market</h4>
+                        <p class="text-gray-600">Experience the local culture firsthand. Find unique handmade crafts,
+                            taste traditional snacks, and meet our friendly artisans.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- PENYURATAN SECTION -->
+        <section id="penyuratan" class="text-center mb-16 md:mb-24 fade-in-section">
+            <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">PENYURATAN DESA</h3>
+            <p class="max-w-2xl mx-auto text-gray-600 mb-12">Explore the natural wonders and cultural landmarks that
+                make our village unique.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/22c55e/ffffff?text=Emerald+Waterfall"
+                        class="w-full h-48 object-cover" alt="Emerald Waterfall">
+                    <div class="p-6">
+                        <h4
+                            class="font-bold text-xl mb-2 inline-block bg-blue-100 text-black-800 font-semibold px-4 py-1 rounded mb-2 mt-2 transition-colors duration-200 hover:bg-gray-500 hover:text-white cursor-pointer">
+                            <a href="https://desamb.id/peraturan-desa">Pembuatan SKTM</a>
+                        </h4>
+                        <p class="text-gray-600">A hidden gem where you can enjoy the cool, refreshing water surrounded
+                            by lush greenery. A perfect spot for relaxation.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/f59e0b/ffffff?text=Sunrise+Hill"
+                        class="w-full h-48 object-cover" alt="Sunrise Hill"><a href="">
+                        <div class="p-6">
+                            <h4
+                                class="font-bold text-xl mb-2 inline-block bg-blue-100 text-black-800 font-semibold px-4 py-1 rounded mb-2 mt-2 transition-colors duration-200 hover:bg-gray-500 hover:text-white cursor-pointer">
+                                Pembuatan Surat Perceraian
+                            </h4>
+                            <p class="text-gray-600">Take an early morning trek to witness a breathtaking sunrise over
+                                the
+                                entire valley. The view is truly unforgettable.</p>
+                    </a>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div
+                class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                <img src="https://placehold.co/600x400/8b5cf6/ffffff?text=Artisan+Market"
+                    class="w-full h-48 object-cover" alt="Artisan Market">
+                <div class="p-6">
+                    <h4
+                        class="font-bold text-xl mb-2 inline-block bg-blue-100 text-black-800 font-semibold px-3 py-2 rounded mb-2 mt-2 transition-colors duration-200 hover:bg-gray-500 hover:text-white cursor-pointer">
+                        <a href="">Pembuatan surat Kematian</a>
+                    </h4>
+                    <p class="text-gray-600">Experience the local culture firsthand. Find unique handmade crafts,
+                        taste traditional snacks, and meet our friendly artisans.</p>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="location" class="fade-in-section bg-white p-8 md:p-12 rounded-2xl shadow-xl">
+            <div class="grid md:grid-cols-5 gap-12 items-center">
+                <div class="md:col-span-2">
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Visit Us</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        We are located in the heart of Indonesia's serene countryside, a peaceful retreat away from the
+                        hustle and bustle of the city.
+                    </p>
+                    <div class="space-y-4 text-gray-700">
+                        <p><strong>Address:</strong> Jl. Paradiso No. 12, Desa Lestari, Kecamatan Asri, Kabupaten Hijau,
+                            Indonesia</p>
+                        <p><strong>Email:</strong> contact@desalestari.com</p>
+                        <p><strong>Best time to visit:</strong> April - October (Dry Season)</p>
+                    </div>
+                </div>
+                <div class="md:col-span-3 h-80 md:h-96 rounded-lg overflow-hidden shadow-lg">
+                    <!-- This is a placeholder for an interactive map. -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d960.5546288531086!2d116.4003225!3d-8.6006427!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dcdb521593382fb%3A0xe1deb7886afc3016!2sKantor%20Camat%20Montong%20Gading!5e1!3m2!1sid!2sid!4v1758773155846!5m2!1sid!2sid"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p>&copy; 2025 Desa Montong Betok. All Rights Reserved.</p>
+            <p class="text-gray-400 mt-2">Designed with love to showcase our beautiful home.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
